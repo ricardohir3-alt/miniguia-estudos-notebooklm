@@ -1,8 +1,8 @@
-# 📚 Miniguia de Estudos: Criando Dashboards Comerciais com Python (Streamlit e SQLAlchemy)
+# Miniguia de Estudos: Criando Dashboards Comerciais com Python (Streamlit e SQLAlchemy)
 
 Bem-vindo ao meu repositório do desafio da DIO! Este projeto utiliza o **NotebookLM** da Google como ferramenta de aprendizagem ativa para explorar e consolidar conhecimentos sobre o desenvolvimento de aplicações web voltadas para a gestão e inteligência de negócios.
 
-## 🎯 Contexto e Objetivos
+## Contexto e Objetivos
 
 O tema escolhido para este caderno temático é a **Integração de Python com Streamlit e SQLAlchemy para construção de Sistemas Comerciais**. 
 
@@ -12,7 +12,7 @@ O tema escolhido para este caderno temático é a **Integração de Python com S
 - Mapear as melhores práticas para organizar o código em projetos de automação e análise de dados (ex: cadastro de motoristas, fornecedores e controle de despesas).
 - Utilizar a IA para destrinchar conceitos complexos de documentações técnicas oficiais.
 
-## 📂 Curadoria de Fontes
+## Curadoria de Fontes
 
 Para alimentar o NotebookLM e garantir que a IA tivesse um contexto técnico preciso, foram selecionadas as seguintes fontes abertas:
 
@@ -21,7 +21,7 @@ Para alimentar o NotebookLM e garantir que a IA tivesse um contexto técnico pre
 3. **[Guia de Boas Práticas em Python para Análise de Dados]** (PDF) - Contexto sobre manipulação de dados comerciais e lógicas de negócios.
 *(Nota: Substitua pelos links ou nomes exatos dos PDFs que você subir no NotebookLM)*
 
-## 🛠️ Engenharia de Prompts e "Cicatrizes"
+## Engenharia de Prompts e "Cicatrizes"
 
 Durante a exploração do tema no NotebookLM, testei diferentes abordagens de prompts para extrair o melhor conhecimento das fontes.
 
@@ -34,7 +34,7 @@ Durante a exploração do tema no NotebookLM, testei diferentes abordagens de pr
 > *"Com base no documento sobre SQLAlchemy e na documentação do Streamlit, crie um passo a passo de como configurar uma `engine` segura que não trave a aplicação web ao recarregar a página."*
 * **Resultado:** Excelente. A IA utilizou o conceito de `@st.cache_resource` do Streamlit combinado com a criação da Engine do SQLAlchemy, explicando o porquê dessa prática.
 
-## 📖 Miniguia de Estudo (Consolidado)
+## Miniguia de Estudo (Consolidado)
 
 ### 1. Resumos Estruturados
 * **Streamlit para Dashboards:** É uma biblioteca que transforma scripts Python em web apps interativos em minutos. Ideal para exibir métricas de fretes, impostos (como ICMS) e cadastro de fornecedores sem precisar escrever HTML/CSS complexo.
